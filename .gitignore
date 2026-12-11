@@ -1,0 +1,6 @@
+# JetBrains / CLion — machine-local state, not project data.
+# (workspace.xml's PREVIOUS_COMMIT_AUTHORS list once published the git email.)
+.idea/
+
+# CMake build directories (CLion default: cmake-build-<Profile>)
+cmake-build-*/
